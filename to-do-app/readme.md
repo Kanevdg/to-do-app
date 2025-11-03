@@ -28,11 +28,10 @@ SQL JOIN-query’s
 Installatie:
 
 1. Download of clone het project.  
-2. Maak een nieuwe database aan in phpMyAdmin, genaamd: `todo_app`.  
+2. Maak een nieuwe database aan in phpMyAdmin, genaamd: todo_app.  
 3. Importeer het SQL-bestand dat bij het project zit.  
-4. Pas de databasegegevens aan in het PHP-bestand als dat nodig is.  
-5. Start een lokale PHP-server met het commando:php -S localhost:8000
-6. Open daarna de website in je browser via: http://localhost:8000
+4. Pas de databasegegevens aan in db.php als dat nodig is.
+5. Open de website op je localhost.
 
 Doel:
 
